@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "peyk-hafez",
+    "slug": "peyk-hafez-v3",
+    "scheme": "peykhafez",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": [
+      "android"
+    ],
+    "icon": "./assets/icon.png",
+    "android": {
+      "package": "com.pikhafez.peykhafezv3",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "af2cde8a-8407-4197-8139-d4e737c5a65c"
+      }
+    }
+  }
+}

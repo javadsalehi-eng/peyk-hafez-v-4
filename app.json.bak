@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "peyk-hafez",
+    "slug": "peyk-hafez-v3",
+    "scheme": "peykhafez",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": [
+      "android"
+    ],
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": false,
+    "extra": {
+      "eas": {
+        "projectId": "b86cb942-7e3c-4a47-ac02-df14a1ef7fdb"
+      }
+    },
+    "android": {
+      "package": "com.javadhafez.peykhafezv3"
+    },
+    "owner": "javad-hafez"
+  }
+}
