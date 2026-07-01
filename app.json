@@ -10,11 +10,7 @@
     ],
     "icon": "./assets/icon.png",
     "android": {
-      "package": "com.pikhafez.peykhafezv3",
-      "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
-      }
+      "package": "com.pikhafez.peykhafezv3"
     },
     "extra": {
       "eas": {
