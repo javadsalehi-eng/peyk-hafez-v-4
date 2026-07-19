@@ -1,6 +1,7 @@
-node_modules
-.expo
-.git
-npm-debug.log
-android
-ios
+node_modules/
+.expo/
+android/
+ios/
+*.log
+*.tar.gz
+*.bak

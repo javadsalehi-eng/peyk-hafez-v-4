@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "peyk-hafez",
+    "slug": "peyk-hafez",
+    "version": "1.0.0",
+    "platforms": [
+      "android"
+    ],
+    "android": {
+      "package": "com.peykhafez.app"
+    },
+    "extra": {
+      "eas": {}
+    },
+    "plugins": [
+      "expo-status-bar"
+    ]
+  }
+}

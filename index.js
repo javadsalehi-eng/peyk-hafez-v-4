@@ -1,4 +1,1 @@
-import { registerRootComponent } from "expo";
-import Root from "./src/navigation/Root";
-
-registerRootComponent(Root);
+import { registerRootComponent } from 'expo'; import App from './App'; registerRootComponent(App);

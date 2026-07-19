@@ -1,21 +1,30 @@
 {
   "expo": {
-    "name": "peyk-hafez",
-    "slug": "peyk-hafez-v3",
-    "scheme": "peykhafez",
+    "name": "پیک حافظ",
+    "slug": "peyk-hafez",
     "version": "1.0.0",
     "orientation": "portrait",
     "platforms": [
       "android"
     ],
     "icon": "./assets/icon.png",
-    "android": {
-      "package": "com.pikhafez.peykhafezv3"
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
     },
-    "extra": {
-      "eas": {
-        "projectId": "af2cde8a-8407-4197-8139-d4e737c5a65c"
+    "android": {
+      "package": "com.peykhafez.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
       }
+    },
+    "plugins": [
+      "expo-status-bar"
+    ],
+    "extra": {
+      "eas": {}
     }
   }
 }
